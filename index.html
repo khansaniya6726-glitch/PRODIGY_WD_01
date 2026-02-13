@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task-01 | Pro Responsive Landing   saniya khan</title>
+    <link rel="stylesheet" href="task.css">
+    <!-- Remix Icon for professional icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <!-- Google Fonts: Plus Jakarta Sans for a modern tech look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="ri-code-s-slash-line"></i>
+                <span>Task<span class="highlight">-01</span></span>
+            </a>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#specs" class="nav-link">Specifications</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#start" class="btn-glass">Get Started</a></li>
+            </ul>
+
+            <div class="hamburger" id="hamburger">
+                <span class="line"></span>
+                <span class="line"></span>
+                <span class="line"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <!-- Background Gradient Mesh -->
+        <div class="bg-gradient-mesh"></div>
+        
+        <div class="container hero-grid">
+            <!-- Left Content -->
+            <div class="hero-content reveal-left">
+                <div class="badge">
+                    <i class="ri-flashlight-fill"></i> Interactive Assignment
+                </div>
+                <h1>Build Responsive <br> <span class="text-gradient">Landing Pages</span></h1>
+                <p class="hero-desc">
+                    Master the art of creating interactive navigation menus. 
+                    Implement scroll detection, fixed positioning, and dynamic styling changes 
+                    using modern HTML, CSS, and JavaScript techniques.
+                </p>
+                <div class="cta-group">
+                    <button class="btn-primary">
+                        Start Coding <i class="ri-arrow-right-line"></i>
+                    </button>
+                    <button class="btn-secondary">
+                        <i class="ri-github-fill"></i> View Source
+                    </button>
+                </div>
+                
+                <!-- Social Proof / Stats -->
+                <div class="stats">
+                    <div><span>100%</span> Responsive</div>
+                    <div><span>60fps</span> Animation</div>
+                </div>
+            </div>
+
+            <!-- Right Content (Glass Card) -->
+            <div class="hero-visual reveal-right">
+                <!-- Decorative Elements -->
+                <div class="floating-card card-1">
+                    <div class="icon-box"><i class="ri-layout-masonry-fill"></i></div>
+                    <span>HTML Structure</span>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="icon-box"><i class="ri-palette-fill"></i></div>
+                    <span>CSS Styling</span>
+                </div>
+                <div class="floating-card card-3">
+                    <div class="icon-box"><i class="ri-terminal-box-fill"></i></div>
+                    <span>JS Logic</span>
+                </div>
+
+                <!-- Main Requirement Card -->
+                <div class="glass-panel">
+                    <div class="panel-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                        <span>task_requirement.txt</span>
+                    </div>
+                    <div class="panel-body">
+                        <h3>Task Description</h3>
+                        <p>
+                            "Create an interactive navigation menu. Change styles on scroll or hover. 
+                            Ensure fixed positioning and full-page visibility."
+                        </p>
+                        <div class="code-snippet">
+                            <span class="keyword">const</span> nav = document.<span class="func">querySelector</span>(<span class="str">'nav'</span>);<br>
+                            <span class="keyword">window</span>.<span class="func">addEventListener</span>(<span class="str">'scroll'</span>, () => { ... });
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2>Framework Features</h2>
+                <p>Professional grade interactions implemented from scratch.</p>
+            </div>
+            
+            <div class="feature-grid">
+                <div class="feature-card reveal-up">
+                    <div class="f-icon"><i class="ri-anchor-line"></i></div>
+                    <h3>Sticky Navigation</h3>
+                    <p>The header utilizes <code>position: fixed</code> combined with a scroll event listener to toggle classes dynamically.</p>
+                </div>
+                <div class="feature-card reveal-up">
+                    <div class="f-icon"><i class="ri-magic-line"></i></div>
+                    <h3>Glassmorphism</h3>
+                    <p>Utilizing <code>backdrop-filter: blur()</code> to create depth and hierarchy in the UI elements.</p>
+                </div>
+                <div class="feature-card reveal-up">
+                    <div class="f-icon"><i class="ri-smartphone-line"></i></div>
+                    <h3>Mobile First</h3>
+                    <p>A fully responsive hamburger menu that transforms navigation on smaller viewport devices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
